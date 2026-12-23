@@ -1,17 +1,9 @@
-# ahmat_sesi11_app
+<img width="1209" height="2553" alt="Screenshot_20261223_224119" src="https://github.com/user-attachments/assets/3108c999-b4b0-4163-b43c-2f05bb7d845c" />
 
-A new Flutter project.
+<img width="1209" height="2553" alt="Screenshot_20261223_224147" src="https://github.com/user-attachments/assets/05e2a7c4-0874-48a7-8781-f6289eb67f43" />
 
-## Getting Started
+<img width="1209" height="2553" alt="Screenshot_20261223_224203" src="https://github.com/user-attachments/assets/e554c125-d63f-40a6-8b8f-d7e72d3acbcc" />
 
-This project is a starting point for a Flutter application.
+<img width="1209" height="2553" alt="Screenshot_20261223_225611" src="https://github.com/user-attachments/assets/b71c6f67-df25-48c0-99b2-986d29c76a91" />
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+<img width="1209" height="2553" alt="Screenshot_20261223_225616" src="https://github.com/user-attachments/assets/f0ad87a8-69e1-40a9-a120-ce7c95b0f973" />
